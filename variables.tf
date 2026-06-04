@@ -4,14 +4,14 @@ variable "vpc_cidr" {
   default     = "10.1.0.0/16"
 }
 
-variable "subnet_cidr" {
-  description = "CIDR block para la subnet"
-  type        = string
-  default     = "10.1.1.0/24"
+variable "subnet_cidrs" {
+  description = "Lista de CIDRs para múltiples subnets"
+  type        = list(string)
+  default     = ["10.1.1.0/24"]
 }
 
 variable "availability_zone" {
-  description = "Availability zone donde se creará la subnet"
+  description = "Availability zone donde se crearán las subnets"
   type        = string
   default     = "us-east-1a"
 }

@@ -37,3 +37,13 @@ module "vpc" {
 | vpc_id | ID de la VPC creada |
 | subnet_ids | ID de la subnet creada |
 | security_group_id | ID del security group creado |
+
+## Dependencias
+- Terraform >= 1.0.0
+- AWS Provider ~> 5.0
+- Credenciales AWS configuradas con permisos para VPC, Subnets y Security Groups
+
+## Recursos creados
+- `aws_vpc` - Red virtual privada
+- `aws_subnet` - Subnets dentro de la VPC (soporta múltiples)
+- `aws_security_group` - Grupo de seguridad con acceso SSH

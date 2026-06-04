@@ -4,8 +4,8 @@ output "vpc_id" {
 }
 
 output "subnet_ids" {
-  description = "ID de la subnet creada"
-  value       = [aws_subnet.this.id]
+  description = "Lista de IDs de las subnets creadas"
+  value       = aws_subnet.this[*].id
 }
 
 output "security_group_id" {
